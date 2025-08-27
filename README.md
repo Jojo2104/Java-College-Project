@@ -293,16 +293,11 @@ This project successfully demonstrates:
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
-
-## 👨‍💻 About the Developer
-
-**Josna Jojen**  
-Roll Number: 1032221104  
-Class: T.Y. B.Tech  
+This project is open source.
 
 *Building practical solutions through code, one habit at a time.* 🌱
 
 ---
 
 **Ready to build better habits? Clone, compile, and start tracking your progress today!** ⭐
+
