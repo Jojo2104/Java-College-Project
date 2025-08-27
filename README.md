@@ -2,7 +2,7 @@
 
 A comprehensive console-based habit tracking application built in Java that empowers users to cultivate and sustain positive habits through daily progress monitoring. This project demonstrates fundamental programming principles including Object-Oriented Programming (OOP), file handling, modular design, and interactive console-based user engagement.
 
-**Developed by:** Josna Jojen | **Roll No:** 1032221104 | **Class:** T.Y. B.Tech
+**Developed by:** Josna Jojen 
 
 ## 🎬 Demo
 
@@ -300,4 +300,5 @@ This project is open source.
 ---
 
 **Ready to build better habits? Clone, compile, and start tracking your progress today!** ⭐
+
 
